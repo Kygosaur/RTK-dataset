@@ -1,0 +1,9 @@
+train: /content/drive/MyDrive/RTK covid/RTK_model_split_output/train/images
+val: /content/drive/MyDrive/RTK covid/RTK_model_split_output/val/images
+test: /content/drive/MyDrive/RTK covid/RTK_model_split_output/test/images
+nc: 4
+names:
+- c_n
+- t_n
+- t_p
+- c_p
